@@ -1,8 +1,10 @@
-import styles from './amirsaidxon.modules.css'
+import styles from './amirsaidxon.module.css'
 
 function Amirsaidxon() {
   return (
-    <div>Amirsaidxon</div>
+    <div>
+        <h1>Amirsaidxon qilgan kodlar</h1>
+    </div>
   )
 }
 
